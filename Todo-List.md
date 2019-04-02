@@ -17,3 +17,4 @@ _**(Note this is a generalized list for public view and may not include everythi
 * _(Major)_ Day/Night system (and time?). Super basic command exists currently to quick swap between times but needs further development.
 * _(Major)_ Include darkrpmodification folder. No real documentation on where stuff that goes in here would go if they were in a derived gamemode so I've opted to keep them in there. Mainly hud and config stuff.
 * _(Major)_ Vehicle system rework. Currently the vheicle system needs a major rework as you can buy a car and spam it 30 times. I think I'm just going to set owner to vehicles, check if they're still in existence when the player hits spawn, and if so remove and respawn. Not sure how WAC stuff will work as they blow up and whatnot. Perhaps do respawn still but enable invincibility?
+* _(Major)_ Remove debug commands. Lot of those around right now that can be used to cause problems.
