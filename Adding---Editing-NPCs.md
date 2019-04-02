@@ -5,4 +5,4 @@ To start, head over to the npcspawn.lua file in openoceanrp/gamemode. Any edits 
 
 # Adding existing NPCs:
 Under the table "npcoorptable" you'll see multiple entries, this is where you add your npc to get it to automatically spawn. The format is as follows:
-`{"fishdude", "Fish Market (RH)", Vector(-9944.103516, 13818.609375, 0.320469), Angle(4.290401, -43.788239, 0.000000)},`
+> {"fishdude", "Fish Market (RH)", Vector(-9944.103516, 13818.609375, 0.320469), Angle(4.290401, -43.788239, 0.000000)},
