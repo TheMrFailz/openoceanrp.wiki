@@ -1,1 +1,5 @@
-(Blank)
+# All the crap you should do if you're installing this:
+This gamemode isn't designed to change maps on the regular (but then again most darkRP edits aren't). As such it's really important you pick a map and stick with it. I recommend any of the twin harbor edits as they work fine.
+
+* First and foremost: You're gonna wanna setup (or disable(?)) NPCs after you pick a map. [There's a page here](https://github.com/TheMrFailz/openoceanrp/wiki/Adding---Editing-NPCs) that I wrote specifically to guide you through the process more or less but if your IQ is above room temperature you should do fine. 
+* Next, you'll want to (assuming you have a vehicle dealer) setup vehicles. Head over to gamemode/boatsales.lua and it's pretty self explanatory from there. You'll want to change the default vehicle spawn positions and maybe add/delete some of your own too, lest you want things spawning in the wrong places.
