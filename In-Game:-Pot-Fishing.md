@@ -9,7 +9,10 @@ In OpenOceanRP you sell fish to some dude on the beach who's name isn't importan
 
 In gameplay terms, every fish has four prices that are partially determined by the fish listing creator and partially
 created by the gamemode itself. 
-* **Starting Point Price:** When the server starts this is the price that you'll first see and should be considered the "normal" price.
+* **Starting Point Price:** When the server starts this is the price that you'll first see and should be considered the "normal" price. You can view this at any time by talking to any fish market vendor.
 * **Rock Bottom Price:** Exactly 25% of the starting base price. When you sell fish and inevitably drop the fish's price, this value is the absolute lowest price that that particular fish can go down to.
+* **Current Market Price:** The current market price is exactly as it's named and reflects all the recent transactions that have occurred. You can view the current market price at any time by talking to any fish market vendor.
+* **Maximum Market Price:** Exactly 135% of the base fish price, and can only happen when no one's sold any of a particular fish in a while.
+
 
 
