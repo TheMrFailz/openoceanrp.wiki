@@ -5,3 +5,8 @@ Pot fishing is by far the simplest and easiest method of getting money in OpenOc
 Within pot fishing there are two main styles of pots: trap pots and standard fish pots. Both are fairly simple in that all you need to do to use them is to take fish bait, touch it to the fish trap, open the UI, and hit deploy. The difference primarily lies in the fact that the fish trap is small and extremely cheap to operate but can't hold more than 5 fish while the standard fishing pot can hold a whopping 20 fish at the cost of being more expensive. Fishing nets and crab pots behave slightly differently and will be explained in another article.
 
 ### Fish, the Fish Market, and you:
+In OpenOceanRP you sell fish to some dude on the beach who's name isn't important. What is important is that he is beholden to Big Fishery and the global fish market which means he's gonna change his prices depending on what's in high demand. Enjoy selling nothing but Bitterlings? Hope you weren't planning on retiring with that because eventually you're going to overstock the fish market and crash fish prices.
+
+In gameplay terms, every fish has four prices that are partially determined by the fish listing creator and partially
+created by the gamemode itself. The first price is the starting point price. When the server starts this is the price that you'll first see and should be considered the "normal" price. Next is the rock bottom price, which is exactly 25% of the starting base price.
+
