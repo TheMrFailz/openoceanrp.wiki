@@ -1,1 +1,1 @@
-Looking for gameplay info like fish depths and tutorials? Click here.
+Looking for gameplay info like fish depths and tutorials? [Click here.](https://github.com/TheMrFailz/openoceanrp/wiki/In-Game:-Main)
