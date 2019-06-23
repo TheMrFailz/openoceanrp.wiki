@@ -5,4 +5,4 @@ Congrats, you've stumbled upon the gameplay information section. Here you can fi
 
 # Page Directory:
 * [Pot and Box theft](https://github.com/TheMrFailz/openoceanrp/wiki/In-Game:-Pot-and-Box-stealing)
-* yeet
+* [Pot Fishing](https://github.com/TheMrFailz/openoceanrp/wiki/In-Game:-Pot-Fishing)
