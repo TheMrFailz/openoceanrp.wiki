@@ -1,1 +1,1 @@
-This is a demonstration sidebar.
+Looking for gameplay info like fish depths and tutorials? Click here.
