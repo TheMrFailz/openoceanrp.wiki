@@ -14,5 +14,16 @@ created by the gamemode itself.
 * **Current Market Price:** The current market price is exactly as it's named and reflects all the recent transactions that have occurred. You can view the current market price at any time by talking to any fish market vendor.
 * **Maximum Market Price:** Exactly 135% of the base fish price, and can only happen when no one's sold any of a particular fish in a while.
 
+### Fish Depths:
+Now that you've got a fish in mind that you'd like to fish for you'll need to figure out what depth to set your pots at. Following this is a list of all the default fish and their stock depths. You can find your current fishing depth using the depth measurement tool.
+
+* **Bitterling**: Min Depth - 0 Max Depth - 100
+* **Gold Fish**: Min Depth - 50 Max Depth - 220
+* **Snapper**: Min Depth - 220 Max Depth - 400
+* **Loach**: Min Depth - 400 Max Depth - 600
+* **Goby**: Min Depth - 600 Max Depth - 800
+* **Catfish**: Min Depth - 2500 Max Depth - 2700
+* **Euro Carp**: Min Depth - 1300 Max Depth - 1800
+
 
 
