@@ -1,1 +1,1 @@
-`_To Do: Landing page for vanilla gamemode gameplay information._`
+_To Do: Landing page for vanilla gamemode gameplay information._
