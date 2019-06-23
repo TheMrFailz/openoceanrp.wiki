@@ -8,5 +8,8 @@ Within pot fishing there are two main styles of pots: trap pots and standard fis
 In OpenOceanRP you sell fish to some dude on the beach who's name isn't important. What is important is that he is beholden to Big Fishery and the global fish market which means he's gonna change his prices depending on what's in high demand. Enjoy selling nothing but Bitterlings? Hope you weren't planning on retiring with that because eventually you're going to overstock the fish market and crash fish prices.
 
 In gameplay terms, every fish has four prices that are partially determined by the fish listing creator and partially
-created by the gamemode itself. The first price is the starting point price. When the server starts this is the price that you'll first see and should be considered the "normal" price. Next is the rock bottom price, which is exactly 25% of the starting base price.
+created by the gamemode itself. 
+* **Starting Point Price:** When the server starts this is the price that you'll first see and should be considered the "normal" price.
+* **Rock Bottom Price:** Exactly 25% of the starting base price. When you sell fish and inevitably drop the fish's price, this value is the absolute lowest price that that particular fish can go down to.
+
 
